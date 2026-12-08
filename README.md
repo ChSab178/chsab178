@@ -44,5 +44,5 @@ I'm a developer based in Pakistan, building responsive websites with React and N
 
 ## GitHub stats
 
-![ChSab178's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChSab178&show_icons=true&theme=dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChSab178&layout=compact&theme=dark)
+![ChSab178's GitHub stats](https://github-stats-extended.vercel.app/api?username=ChSab178&show_icons=true&theme=radical)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ChSab178&layout=compact&theme=radical)
