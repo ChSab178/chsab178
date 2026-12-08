@@ -1,138 +1,48 @@
-# 👋 Hello, I'm Hammad Asghar
+# Hi, I'm Hammad Asghar 👋
 
-### <samp>**Full-Stack Developer** | **Open-Source Contributor** | **Software Architect**</samp>
+**Full-Stack Web Developer — React & Next.js websites, Flutter mobile apps**
 
-<p align="center">
-  <a href="https://github.com/ChSab178">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3500&pause=800&color=00FF00&background=0D1117&center=true&vCenter=true&width=700&lines=Building+scalable+web+applications;Full-Stack+Development;Open-Source+Passion;System+Design+Expert" alt="Typing SVG" />
-  </a>
-</p>
+[![GitHub followers](https://img.shields.io/github/followers/ChSab178?style=flat-square)](https://github.com/ChSab178?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=ChSab178&label=Profile%20views&style=flat-square)](https://github.com/ChSab178)
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white)](https://www.fiverr.com/hammad_178)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ChSab178&label=Profile+Views&color=00FF00&style=flat-square" alt="Profile Views" />
-  <a href="https://github.com/ChSab178?tab=followers">
-    <img src="https://img.shields.io/github/followers/ChSab178?label=Followers&style=flat-square&color=00FF00" alt="Followers" />
-  </a>
-</p>
+I'm a developer based in Pakistan, building responsive websites with React and Next.js, and mobile apps with Flutter. I have 3 years of experience building web and Flutter apps. I speak English and Urdu.
 
----
+## What I do
 
-## 🛠️ **Technical Arsenal**
+- Responsive landing pages and business websites in React / Next.js
+- Flutter app screens and simple apps from a Figma design
+- Clean, responsive layouts that work on mobile, tablet, and desktop
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,js,react,express,postgres,mongodb,tailwind,html,css,git,github&theme=dark" alt="Tech Stack Icons" />
-  </a>
-</p>
+## Tech I use
 
-<details>
-  <summary><b>📦 View Detailed Stack & Tools</b></summary>
-  <br>
-  <table>
-    <tr>
-      <td><b>💻 Languages</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </td>
-    </tr>
-    <tr>
-      <td><b>⚛️ Frontend</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      </td>
-    </tr>
-    <tr>
-      <td><b>⚙️ Backend</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-      </td>
-    </tr>
-    <tr>
-      <td><b>🗄️ Database & ORM</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
-        <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white" />
-      </td>
-    </tr>
-  </table>
-</details>
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
----
+## Open source
 
-## 📊 **Development Analytics & Stats**
+- [modelcontextprotocol/python-sdk #3993](https://github.com/modelcontextprotocol/python-sdk/pull/3993) — fix: prefix OAuth routes with the issuer URL path (Fixes #1335)
 
-![ChSab178's GitHub stats](https://github-stats-extended.vercel.app/api?username=ChSab178&show_icons=true&theme=radical)
+## Hire me
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=ChSab178&layout=compact&theme=radical)
----
+- Fiverr: [fiverr.com/hammad_178](https://www.fiverr.com/hammad_178) — modern responsive websites, and Flutter apps
 
-## 🐍 **Contribution Snake Animation**
+## Connect
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ChSab178/chsab178/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammad-asghar-a879b1414/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/itx_choudhary17)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ChSab178)
 
----
+## GitHub stats
 
-## ⚡ **System Status & Current Focus**
-
-<p align="center">
-  <table>
-    <tr>
-      <td valign="top" width="50%">
-        <h3>🎯 Currently Building</h3>
-        <ul>
-          <li>Scalable backend architectures with <b>Express</b> & <b>PostgreSQL</b>.</li>
-          <li>High-performance, type-safe frontends using <b>React</b> & <b>TypeScript</b>.</li>
-          <li>Exploring advanced database optimization with <b>Mongoose</b> & <b>Drizzle ORM</b>.</li>
-        </ul>
-      </td>
-      <td valign="top" width="50%">
-        <h3>🔧 System Online</h3>
-        <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding GIF" />
-      </td>
-    </tr>
-  </table>
-</p>
-
----
-
-## 🔥 **Featured Projects**
-
-| 📁 Project | 🏗️ Architecture & Stack | 📝 Description | 🚀 Status |
-| :--- | :--- | :--- | :---: |
-| **[Golang Experiments](https://github.com/ChSab178/Golang)** | `Go` `Backend` `Concurrency` |Exploring new things| 🟢 Active |
-
----
-
-## 🌍 **Professional Network**
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/hammad-asghar-a879b1414/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/itx_choudhary17" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
-  </a>
-  <a href="mailto:hammad.asghar@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/ChSab178" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <sub>✨ <i>"I don't just write code—I engineer experiences. When I'm not building, I'm debugging the matrix."</i> ✨</sub><br>
-  <sub>📊 <i>Profile actively maintained. Last updated: 2026</i></sub>
-</p>
+![ChSab178's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChSab178&show_icons=true&theme=dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChSab178&layout=compact&theme=dark)
